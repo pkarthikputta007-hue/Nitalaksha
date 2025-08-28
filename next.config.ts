@@ -1,11 +1,14 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  output: "standalone",
   trailingSlash: false,
-  outputFileTracingRoot: __dirname,
   images: {
     unoptimized: true,
     domains: [],
+  },
+  experimental: {
+    optimizePackageImports: ['framer-motion'],
   },
   async redirects() {
     return [
