@@ -12,6 +12,17 @@ export const metadata: Metadata = {
   description: "Welcome to Nitalaaksha, crafting timeless interiors that tell your story. Discover a world where design meets emotion.",
   keywords: "architecture, interior design, modern design, innovative spaces, Nitalaaksha",
   authors: [{ name: "Nitalaaksha Architecture" }],
+  metadataBase: new URL('https://nitalaaksha.vercel.app'),
+  openGraph: {
+    title: "Nitalaaksha Architecture - Creating Spaces Through Innovative Design",
+    description: "Welcome to Nitalaaksha, crafting timeless interiors that tell your story. Discover a world where design meets emotion.",
+    type: "website",
+    locale: "en_US",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export const viewport = {
